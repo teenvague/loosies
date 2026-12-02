@@ -1,13 +1,39 @@
 {
-  "fetched_at": "2026-12-01T03:29:57.124Z",
+  "fetched_at": "2026-12-02T11:31:40.390Z",
   "channel": {
     "id": 5680724,
     "slug": "teenvague-loosies",
     "title": "teenvague / loosies",
-    "updated_at": "2026-11-13T04:15:56Z",
-    "count": 82
+    "updated_at": "2026-12-01T14:06:18Z",
+    "count": 83
   },
   "blocks": [
+    {
+      "id": 53616914,
+      "type": "Image",
+      "position": 83,
+      "title": "Simonett | Tigra Tigra - Sheer Silk Chanderi Nighttime Dress with Hand-Embroidery",
+      "href": "https://www.are.na/block/53616914",
+      "connected_at": "2026-12-01T14:06:16Z",
+      "kind": "image",
+      "source": "https://simonett.us/products/tigra-tigra-sheer-silk-chanderi-slip-dress-hand-embroidered-floral-mashroo-hem-band-artisan-beige-niche-independent-designer-high-fashion-aw26-autumn-winter-2026?variant=46927460139196&utm_source=Pinterest&utm_medium=organic",
+      "provider": "simonett.us",
+      "alt": "Simonett | Tigra Tigra - Sheer Silk Chanderi Nighttime Dress with Hand-Embroidery",
+      "image": {
+        "width": 1368,
+        "height": 2052,
+        "ratio": 0.6667,
+        "content_type": "image/jpeg",
+        "updated_at": "2026-12-01T14:06:18Z",
+        "original": "https://d2w9rnfcy7mm78.cloudfront.net/53616914/original_17618d81b6fd980db3c2d80811902881.jpg?1796133978",
+        "medium": "https://images.are.na/eyJidWNrZXQiOiJhcmVuYV9pbWFnZXMiLCJrZXkiOiI1MzYxNjkxNC9vcmlnaW5hbF8xNzYxOGQ4MWI2ZmQ5ODBkYjNjMmQ4MDgxMTkwMjg4MS5qcGciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjEyMDAsImhlaWdodCI6MTIwMCwiZml0IjoiaW5zaWRlIiwid2l0aG91dEVubGFyZ2VtZW50Ijp0cnVlfSwid2VicCI6eyJxdWFsaXR5Ijo3NX0sImpwZWciOnsicXVhbGl0eSI6NzV9LCJyb3RhdGUiOm51bGx9fQ==",
+        "large": "https://images.are.na/eyJidWNrZXQiOiJhcmVuYV9pbWFnZXMiLCJrZXkiOiI1MzYxNjkxNC9vcmlnaW5hbF8xNzYxOGQ4MWI2ZmQ5ODBkYjNjMmQ4MDgxMTkwMjg4MS5qcGciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjE4MDAsImhlaWdodCI6MTgwMCwiZml0IjoiaW5zaWRlIiwid2l0aG91dEVubGFyZ2VtZW50Ijp0cnVlfSwid2VicCI6eyJxdWFsaXR5Ijo3NX0sImpwZWciOnsicXVhbGl0eSI6NzV9LCJyb3RhdGUiOm51bGx9fQ=="
+      },
+      "files": [
+        "53616914-medium.webp",
+        "53616914-large.webp"
+      ]
+    },
     {
       "id": 52740605,
       "type": "Image",
